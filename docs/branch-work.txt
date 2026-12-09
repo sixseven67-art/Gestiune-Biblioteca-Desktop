@@ -1,0 +1,1 @@
+Documentatie pentru integrarea prototipului si diagramelor UML.
