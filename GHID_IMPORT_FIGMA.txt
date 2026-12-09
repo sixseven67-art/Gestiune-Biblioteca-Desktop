@@ -1,0 +1,15 @@
+GHID RAPID – IMPORT ÎN FIGMA
+
+1. Descarcă și dezarhivează pachetul.
+2. Deschide Figma și creează un Design file nou.
+3. Trage fișierele SVG din folderul prototype pe pagina Figma (sau folosește File > Place image).
+4. Fiecare SVG va apărea ca un grup vectorial. Pentru editare, selectează-l și folosește Ungroup (Ctrl+Shift+G) de câteva ori.
+5. Creează conexiunile în fila Prototype:
+   - Butonul „Adaugă carte” din pagina principală -> frame-ul „Adăugare carte”.
+   - Butonul „Împrumut / retur” -> frame-ul „Împrumut / retur”.
+   - „Anulează” / X -> pagina principală.
+6. Pentru a simula întoarcerea la catalog după salvare, conectează butonul „Salvează cartea” la pagina principală.
+7. Setează pagina principală ca Flow starting point și testează cu Present.
+
+NOTĂ:
+SVG-urile sunt machete vizuale editabile, nu fișiere .fig native. Conexiunile Prototype trebuie create în Figma după import. Imaginile de copertă din acest model sunt elemente grafice decorative, nu coperți oficiale.
