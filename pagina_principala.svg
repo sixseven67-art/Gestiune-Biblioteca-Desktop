@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1000" viewBox="0 0 1440 1000">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C35"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CFF"/><stop offset="1" stop-color="#5D4AE8"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65E4D2"/><stop offset="1" stop-color="#2DB8B0"/></linearGradient>
+ <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6A46B"/><stop offset="1" stop-color="#6C463D"/></linearGradient>
+ <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#708DBD"/><stop offset="1" stop-color="#243B67"/></linearGradient>
+ <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D97867"/><stop offset="1" stop-color="#512E4D"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<g id="fundal">
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="url(#bg)" stroke="none" stroke-width="1" opacity="1" />
+</g>
+<g id="bara-laterala">
+<rect x="0" y="0" width="250" height="1000" rx="0" fill="#10172B" stroke="none" stroke-width="1" opacity="1" />
+<rect x="24" y="26" width="48" height="48" rx="15" fill="url(#accent)" stroke="none" stroke-width="1" opacity="1" />
+<text x="48" y="58" font-family="Inter, Arial, sans-serif" font-size="26" fill="#FFFFFF" font-weight="800" text-anchor="middle" >B</text>
+<text x="88" y="48" font-family="Inter, Arial, sans-serif" font-size="17" fill="#FFFFFF" font-weight="800" text-anchor="start" >BIBLIOTECA</text>
+<text x="88" y="68" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8994B4" font-weight="600" text-anchor="start" >BOOKSPACE • DESKTOP</text>
+<rect x="18" y="104" width="214" height="46" rx="12" fill="#25264B" stroke="#5148A8" stroke-width="1" opacity="1" />
+<text x="48" y="132" font-family="Inter, Arial, sans-serif" font-size="20" fill="#A99EFF" font-weight="600" text-anchor="middle" >▦</text>
+<text x="76" y="132" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="start" >Prezentare</text>
+<text x="48" y="190" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8792B0" font-weight="600" text-anchor="middle" >▤</text>
+<text x="76" y="190" font-family="Inter, Arial, sans-serif" font-size="14" fill="#AAB3CC" font-weight="450" text-anchor="start" >Catalog cărți</text>
+<text x="48" y="248" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8792B0" font-weight="600" text-anchor="middle" >⇄</text>
+<text x="76" y="248" font-family="Inter, Arial, sans-serif" font-size="14" fill="#AAB3CC" font-weight="450" text-anchor="start" >Împrumuturi</text>
+<text x="48" y="306" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8792B0" font-weight="600" text-anchor="middle" >♙</text>
+<text x="76" y="306" font-family="Inter, Arial, sans-serif" font-size="14" fill="#AAB3CC" font-weight="450" text-anchor="start" >Cititori</text>
+<text x="48" y="364" font-family="Inter, Arial, sans-serif" font-size="20" fill="#8792B0" font-weight="600" text-anchor="middle" >▥</text>
+<text x="76" y="364" font-family="Inter, Arial, sans-serif" font-size="14" fill="#AAB3CC" font-weight="450" text-anchor="start" >Rapoarte</text>
+<line x1="24" y1="470" x2="226" y2="470" stroke="#303955" stroke-width="1"/>
+<text x="40" y="515" font-family="Inter, Arial, sans-serif" font-size="10" fill="#697695" font-weight="700" text-anchor="start" >GESTIONARE</text>
+<text x="48" y="568" font-family="Inter, Arial, sans-serif" font-size="18" fill="#8792B0" font-weight="400" text-anchor="start" >⚙</text>
+<text x="76" y="568" font-family="Inter, Arial, sans-serif" font-size="14" fill="#AAB3CC" font-weight="400" text-anchor="start" >Setări</text>
+<circle cx="48" cy="930" r="19" fill="#313B59" stroke="none" stroke-width="1"/>
+<text x="48" y="935" font-family="Inter, Arial, sans-serif" font-size="11" fill="#FFFFFF" font-weight="700" text-anchor="middle" >AS</text>
+<text x="80" y="927" font-family="Inter, Arial, sans-serif" font-size="13" fill="#FFFFFF" font-weight="600" text-anchor="start" >Administrator</text>
+<text x="80" y="946" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8994B4" font-weight="400" text-anchor="start" >Bibliotecar</text>
+</g>
+<g id="continut-principal">
+<text x="292" y="54" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8C98B8" font-weight="700" text-anchor="start" >LUNI, 07 DECEMBRIE 2026</text>
+<text x="292" y="103" font-family="Inter, Arial, sans-serif" font-size="30" fill="#FFFFFF" font-weight="750" text-anchor="start" >Bună dimineața! 👋</text>
+<text x="292" y="133" font-family="Inter, Arial, sans-serif" font-size="14" fill="#9DA8C5" font-weight="400" text-anchor="start" >Iată ce se întâmplă în biblioteca ta astăzi.</text>
+<rect x="1110" y="83" width="142" height="42" rx="12" fill="url(#accent)" stroke="none" stroke-width="1" opacity="1" /><text x="1181.0" y="110" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" >＋  Adaugă carte</text>
+<rect x="1265" y="83" width="145" height="42" rx="12" fill="#202943" stroke="#394665" stroke-width="1" opacity="1" /><text x="1337.5" y="110" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" >⇄  Împrumut / retur</text>
+<rect x="292" y="174" width="258" height="128" rx="18" fill="#1A2440" stroke="#2A3656" stroke-width="1" opacity="1" />
+<circle cx="518" cy="207" r="18" fill="#8B7CFF" stroke="none" stroke-width="1"/>
+<text x="518" y="213" font-family="Inter, Arial, sans-serif" font-size="16" fill="#10172B" font-weight="800" text-anchor="middle" >▤</text>
+<text x="314" y="207" font-family="Inter, Arial, sans-serif" font-size="10" fill="#929FBE" font-weight="700" text-anchor="start" >TOTAL CĂRȚI</text>
+<text x="314" y="253" font-family="Inter, Arial, sans-serif" font-size="31" fill="#FFFFFF" font-weight="750" text-anchor="start" >2.486</text>
+<text x="314" y="280" font-family="Inter, Arial, sans-serif" font-size="11" fill="#8B7CFF" font-weight="600" text-anchor="start" >+8,2% luna aceasta</text>
+<rect x="572" y="174" width="258" height="128" rx="18" fill="#1A2440" stroke="#2A3656" stroke-width="1" opacity="1" />
+<circle cx="798" cy="207" r="18" fill="#65E4D2" stroke="none" stroke-width="1"/>
+<text x="798" y="213" font-family="Inter, Arial, sans-serif" font-size="16" fill="#10172B" font-weight="800" text-anchor="middle" >✓</text>
+<text x="594" y="207" font-family="Inter, Arial, sans-serif" font-size="10" fill="#929FBE" font-weight="700" text-anchor="start" >DISPONIBILE</text>
+<text x="594" y="253" font-family="Inter, Arial, sans-serif" font-size="31" fill="#FFFFFF" font-weight="750" text-anchor="start" >1.842</text>
+<text x="594" y="280" font-family="Inter, Arial, sans-serif" font-size="11" fill="#65E4D2" font-weight="600" text-anchor="start" >74% din colecție</text>
+<rect x="852" y="174" width="258" height="128" rx="18" fill="#1A2440" stroke="#2A3656" stroke-width="1" opacity="1" />
+<circle cx="1078" cy="207" r="18" fill="#F0B66D" stroke="none" stroke-width="1"/>
+<text x="1078" y="213" font-family="Inter, Arial, sans-serif" font-size="16" fill="#10172B" font-weight="800" text-anchor="middle" >⇄</text>
+<text x="874" y="207" font-family="Inter, Arial, sans-serif" font-size="10" fill="#929FBE" font-weight="700" text-anchor="start" >ÎMPRUMUTATE</text>
+<text x="874" y="253" font-family="Inter, Arial, sans-serif" font-size="31" fill="#FFFFFF" font-weight="750" text-anchor="start" >644</text>
+<text x="874" y="280" font-family="Inter, Arial, sans-serif" font-size="11" fill="#F0B66D" font-weight="600" text-anchor="start" >128 active astăzi</text>
+<rect x="1132" y="174" width="258" height="128" rx="18" fill="#1A2440" stroke="#2A3656" stroke-width="1" opacity="1" />
+<circle cx="1358" cy="207" r="18" fill="#E58BB7" stroke="none" stroke-width="1"/>
+<text x="1358" y="213" font-family="Inter, Arial, sans-serif" font-size="16" fill="#10172B" font-weight="800" text-anchor="middle" >♙</text>
+<text x="1154" y="207" font-family="Inter, Arial, sans-serif" font-size="10" fill="#929FBE" font-weight="700" text-anchor="start" >CITITORI ACTIVI</text>
+<text x="1154" y="253" font-family="Inter, Arial, sans-serif" font-size="31" fill="#FFFFFF" font-weight="750" text-anchor="start" >386</text>
+<text x="1154" y="280" font-family="Inter, Arial, sans-serif" font-size="11" fill="#E58BB7" font-weight="600" text-anchor="start" >+12 cititori noi</text>
+<text x="292" y="356" font-family="Inter, Arial, sans-serif" font-size="21" fill="#FFFFFF" font-weight="750" text-anchor="start" >Catalogul bibliotecii</text>
+<text x="292" y="380" font-family="Inter, Arial, sans-serif" font-size="12" fill="#929FBE" font-weight="400" text-anchor="start" >Explorează și gestionează fondul de carte.</text>
+<rect x="1040" y="335" width="220" height="42" rx="11" fill="#1A2440" stroke="#33415F" stroke-width="1" opacity="1" />
+<text x="1060" y="362" font-family="Inter, Arial, sans-serif" font-size="12" fill="#8995B3" font-weight="400" text-anchor="start" >⌕  Caută titlu sau autor...</text>
+<rect x="1270" y="335" width="140" height="42" rx="11" fill="#1A2440" stroke="#33415F" stroke-width="1" opacity="1" />
+<text x="1340" y="362" font-family="Inter, Arial, sans-serif" font-size="11" fill="#D5D9EA" font-weight="600" text-anchor="middle" >☷  Toate categoriile</text>
+<rect x="292" y="405" width="1118" height="520" rx="18" fill="#17213A" stroke="#2B3858" stroke-width="1" opacity="1" />
+<rect x="292" y="405" width="1118" height="52" rx="18" fill="#202B48" stroke="none" stroke-width="1" opacity="1" />
+<text x="322" y="437" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8F9BB9" font-weight="700" text-anchor="start" >CARTE</text>
+<text x="720" y="437" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8F9BB9" font-weight="700" text-anchor="start" >AUTOR</text>
+<text x="920" y="437" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8F9BB9" font-weight="700" text-anchor="start" >CATEGORIE</text>
+<text x="1080" y="437" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8F9BB9" font-weight="700" text-anchor="start" >STATUS</text>
+<text x="1300" y="437" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8F9BB9" font-weight="700" text-anchor="start" >ACȚIUNI</text>
+<line x1="312" y1="547" x2="1390" y2="547" stroke="#2A3653" stroke-width="1"/>
+<rect x="318" y="469" width="42" height="62" rx="6" fill="url(#cover1)" stroke="none" stroke-width="1" opacity="1" />
+<text x="375" y="494" font-family="Inter, Arial, sans-serif" font-size="14" fill="#F5F6FF" font-weight="650" text-anchor="start" >Atomic Habits</text>
+<text x="375" y="516" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8793B2" font-weight="400" text-anchor="start" >ISBN 978-0-00-000000-0</text>
+<text x="720" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#D4D9EA" font-weight="400" text-anchor="start" >James Clear</text>
+<text x="920" y="500" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AAB4CF" font-weight="400" text-anchor="start" >Dezvoltare</text>
+<rect x="1070" y="479" width="104" height="27" rx="14" fill="#173F3E" stroke="none" stroke-width="1" opacity="1" />
+<text x="1122" y="497" font-family="Inter, Arial, sans-serif" font-size="10" fill="#65E4D2" font-weight="650" text-anchor="middle" >Disponibil</text>
+<text x="1305" y="500" font-family="Inter, Arial, sans-serif" font-size="18" fill="#A9B4D1" font-weight="700" text-anchor="middle" >•••</text>
+<line x1="312" y1="638" x2="1390" y2="638" stroke="#2A3653" stroke-width="1"/>
+<rect x="318" y="560" width="42" height="62" rx="6" fill="url(#cover2)" stroke="none" stroke-width="1" opacity="1" />
+<text x="375" y="585" font-family="Inter, Arial, sans-serif" font-size="14" fill="#F5F6FF" font-weight="650" text-anchor="start" >1984</text>
+<text x="375" y="607" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8793B2" font-weight="400" text-anchor="start" >ISBN 978-0-00-000000-0</text>
+<text x="720" y="591" font-family="Inter, Arial, sans-serif" font-size="12" fill="#D4D9EA" font-weight="400" text-anchor="start" >George Orwell</text>
+<text x="920" y="591" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AAB4CF" font-weight="400" text-anchor="start" >Ficțiune</text>
+<rect x="1070" y="570" width="104" height="27" rx="14" fill="#173F3E" stroke="none" stroke-width="1" opacity="1" />
+<text x="1122" y="588" font-family="Inter, Arial, sans-serif" font-size="10" fill="#65E4D2" font-weight="650" text-anchor="middle" >Disponibil</text>
+<text x="1305" y="591" font-family="Inter, Arial, sans-serif" font-size="18" fill="#A9B4D1" font-weight="700" text-anchor="middle" >•••</text>
+<line x1="312" y1="729" x2="1390" y2="729" stroke="#2A3653" stroke-width="1"/>
+<rect x="318" y="651" width="42" height="62" rx="6" fill="url(#cover3)" stroke="none" stroke-width="1" opacity="1" />
+<text x="375" y="676" font-family="Inter, Arial, sans-serif" font-size="14" fill="#F5F6FF" font-weight="650" text-anchor="start" >Dune</text>
+<text x="375" y="698" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8793B2" font-weight="400" text-anchor="start" >ISBN 978-0-00-000000-0</text>
+<text x="720" y="682" font-family="Inter, Arial, sans-serif" font-size="12" fill="#D4D9EA" font-weight="400" text-anchor="start" >Frank Herbert</text>
+<text x="920" y="682" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AAB4CF" font-weight="400" text-anchor="start" >SF &amp; Fantasy</text>
+<rect x="1070" y="661" width="104" height="27" rx="14" fill="#493147" stroke="none" stroke-width="1" opacity="1" />
+<text x="1122" y="679" font-family="Inter, Arial, sans-serif" font-size="10" fill="#F0A5C5" font-weight="650" text-anchor="middle" >Împrumutată</text>
+<text x="1305" y="682" font-family="Inter, Arial, sans-serif" font-size="18" fill="#A9B4D1" font-weight="700" text-anchor="middle" >•••</text>
+<line x1="312" y1="820" x2="1390" y2="820" stroke="#2A3653" stroke-width="1"/>
+<rect x="318" y="742" width="42" height="62" rx="6" fill="url(#cover2)" stroke="none" stroke-width="1" opacity="1" />
+<text x="375" y="767" font-family="Inter, Arial, sans-serif" font-size="14" fill="#F5F6FF" font-weight="650" text-anchor="start" >The Hobbit</text>
+<text x="375" y="789" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8793B2" font-weight="400" text-anchor="start" >ISBN 978-0-00-000000-0</text>
+<text x="720" y="773" font-family="Inter, Arial, sans-serif" font-size="12" fill="#D4D9EA" font-weight="400" text-anchor="start" >J.R.R. Tolkien</text>
+<text x="920" y="773" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AAB4CF" font-weight="400" text-anchor="start" >Fantasy</text>
+<rect x="1070" y="752" width="104" height="27" rx="14" fill="#173F3E" stroke="none" stroke-width="1" opacity="1" />
+<text x="1122" y="770" font-family="Inter, Arial, sans-serif" font-size="10" fill="#65E4D2" font-weight="650" text-anchor="middle" >Disponibil</text>
+<text x="1305" y="773" font-family="Inter, Arial, sans-serif" font-size="18" fill="#A9B4D1" font-weight="700" text-anchor="middle" >•••</text>
+<line x1="312" y1="911" x2="1390" y2="911" stroke="#2A3653" stroke-width="1"/>
+<rect x="318" y="833" width="42" height="62" rx="6" fill="url(#cover1)" stroke="none" stroke-width="1" opacity="1" />
+<text x="375" y="858" font-family="Inter, Arial, sans-serif" font-size="14" fill="#F5F6FF" font-weight="650" text-anchor="start" >Sapiens</text>
+<text x="375" y="880" font-family="Inter, Arial, sans-serif" font-size="9" fill="#8793B2" font-weight="400" text-anchor="start" >ISBN 978-0-00-000000-0</text>
+<text x="720" y="864" font-family="Inter, Arial, sans-serif" font-size="12" fill="#D4D9EA" font-weight="400" text-anchor="start" >Yuval N. Harari</text>
+<text x="920" y="864" font-family="Inter, Arial, sans-serif" font-size="12" fill="#AAB4CF" font-weight="400" text-anchor="start" >Istorie</text>
+<rect x="1070" y="843" width="104" height="27" rx="14" fill="#493147" stroke="none" stroke-width="1" opacity="1" />
+<text x="1122" y="861" font-family="Inter, Arial, sans-serif" font-size="10" fill="#F0A5C5" font-weight="650" text-anchor="middle" >Împrumutată</text>
+<text x="1305" y="864" font-family="Inter, Arial, sans-serif" font-size="18" fill="#A9B4D1" font-weight="700" text-anchor="middle" >•••</text>
+</g>
+</svg>

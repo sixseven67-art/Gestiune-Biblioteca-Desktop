@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="1000" viewBox="0 0 1440 1000">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C35"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CFF"/><stop offset="1" stop-color="#5D4AE8"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65E4D2"/><stop offset="1" stop-color="#2DB8B0"/></linearGradient>
+ <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6A46B"/><stop offset="1" stop-color="#6C463D"/></linearGradient>
+ <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#708DBD"/><stop offset="1" stop-color="#243B67"/></linearGradient>
+ <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D97867"/><stop offset="1" stop-color="#512E4D"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="url(#bg)" stroke="none" stroke-width="1" opacity="1" />
+<rect x="0" y="0" width="1440" height="1000" rx="0" fill="#050816" stroke="none" stroke-width="1" opacity="0.68" />
+<rect x="350" y="135" width="740" height="730" rx="24" fill="#202A46" stroke="#49577C" stroke-width="1.5" opacity="1" />
+<text x="400" y="195" font-family="Inter, Arial, sans-serif" font-size="26" fill="#FFFFFF" font-weight="750" text-anchor="start" >Împrumut / retur</text>
+<text x="400" y="225" font-family="Inter, Arial, sans-serif" font-size="13" fill="#9EAAC8" font-weight="400" text-anchor="start" >Înregistrează circulația unei cărți în bibliotecă.</text>
+<circle cx="1040" cy="182" r="18" fill="#303B5B" stroke="none" stroke-width="1"/>
+<text x="1040" y="188" font-family="Inter, Arial, sans-serif" font-size="24" fill="#FFFFFF" font-weight="400" text-anchor="middle" >×</text>
+<rect x="400" y="255" width="310" height="48" rx="12" fill="url(#accent)" stroke="none" stroke-width="1" opacity="1" />
+<text x="555" y="285" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="700" text-anchor="middle" >⇄  Împrumut</text>
+<rect x="720" y="255" width="320" height="48" rx="12" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<text x="880" y="285" font-family="Inter, Arial, sans-serif" font-size="14" fill="#B9C2DA" font-weight="650" text-anchor="middle" >↶  Retur</text>
+<text x="400" y="350" font-family="Inter, Arial, sans-serif" font-size="10" fill="#AEB9D5" font-weight="700" text-anchor="start" >CARTE SELECTATĂ</text>
+<rect x="400" y="365" width="640" height="86" rx="13" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<rect x="418" y="377" width="42" height="62" rx="6" fill="url(#cover3)" stroke="none" stroke-width="1" opacity="1" />
+<text x="478" y="399" font-family="Inter, Arial, sans-serif" font-size="15" fill="#FFFFFF" font-weight="700" text-anchor="start" >Dune</text>
+<text x="478" y="422" font-family="Inter, Arial, sans-serif" font-size="10" fill="#8995B4" font-weight="400" text-anchor="start" >Frank Herbert  •  ISBN 978-0-441-17271-9</text>
+<text x="400" y="500" font-family="Inter, Arial, sans-serif" font-size="10" fill="#AEB9D5" font-weight="700" text-anchor="start" >CITITOR *</text>
+<rect x="400" y="515" width="640" height="48" rx="10" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<text x="418" y="545" font-family="Inter, Arial, sans-serif" font-size="12" fill="#8995B4" font-weight="400" text-anchor="start" >Selectează cititorul...</text>
+<text x="1015" y="545" font-family="Inter, Arial, sans-serif" font-size="17" fill="#AAB5D0" font-weight="400" text-anchor="start" >⌄</text>
+<text x="400" y="600" font-family="Inter, Arial, sans-serif" font-size="10" fill="#AEB9D5" font-weight="700" text-anchor="start" >DATA ÎMPRUMUTULUI</text>
+<rect x="400" y="615" width="300" height="48" rx="10" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<text x="418" y="645" font-family="Inter, Arial, sans-serif" font-size="12" fill="#E6E9F6" font-weight="400" text-anchor="start" >07.12.2026</text>
+<text x="740" y="600" font-family="Inter, Arial, sans-serif" font-size="10" fill="#AEB9D5" font-weight="700" text-anchor="start" >DATA RETURNĂRII</text>
+<rect x="740" y="615" width="300" height="48" rx="10" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<text x="758" y="645" font-family="Inter, Arial, sans-serif" font-size="12" fill="#E6E9F6" font-weight="400" text-anchor="start" >21.12.2026</text>
+<text x="400" y="710" font-family="Inter, Arial, sans-serif" font-size="10" fill="#AEB9D5" font-weight="700" text-anchor="start" >OBSERVAȚII</text>
+<rect x="400" y="725" width="640" height="48" rx="10" fill="#151E35" stroke="#3B496A" stroke-width="1" opacity="1" />
+<text x="418" y="755" font-family="Inter, Arial, sans-serif" font-size="12" fill="#8995B4" font-weight="400" text-anchor="start" >Note opționale...</text>
+<line x1="400" y1="800" x2="1040" y2="800" stroke="#3B496A" stroke-width="1"/>
+<rect x="790" y="820" width="112" height="42" rx="12" fill="#202943" stroke="#394665" stroke-width="1" opacity="1" /><text x="846.0" y="847" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" >Anulează</text>
+<rect x="920" y="820" width="120" height="42" rx="12" fill="url(#accent)" stroke="none" stroke-width="1" opacity="1" /><text x="980.0" y="847" font-family="Inter, Arial, sans-serif" font-size="14" fill="#FFFFFF" font-weight="650" text-anchor="middle" >Înregistrează</text>
+</svg>
