@@ -37,3 +37,6 @@ Documentația și ghidul de utilizare a prototipului sunt incluse în folderul `
 - Git
 - GitHub
 - UML
+
+  ## Link prototip Figma
+[Deschide prototipul]((https://www.figma.com/design/uVa62h1FaXgyq2zyFAEgXF/Untitled?node-id=0-1&t=wYxCDJHsQtevdCH6-1))
