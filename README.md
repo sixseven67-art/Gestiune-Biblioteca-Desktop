@@ -1,40 +1,39 @@
-# Gestionarea unei biblioteci
+# Gestionarea unei biblioteci – Aplicație Desktop
 
-Proiect de proiectare a interfeței grafice pentru o aplicație desktop destinată evidenței fondului de carte și a împrumuturilor.
+## 1. Descrierea proiectului
+Proiectul constă în proiectarea interfeței grafice pentru o aplicație desktop destinată gestionării unei biblioteci. Sistemul permite vizualizarea catalogului de cărți, înregistrarea cărților noi și gestionarea împrumuturilor și retururilor.
 
-## Scop
-Aplicația permite bibliotecarului să consulte catalogul, să caute și să filtreze cărți, să înregistreze cărți noi și să gestioneze împrumuturile și retururile.
+## 2. Funcționalități principale
+- Vizualizarea catalogului de cărți.
+- Căutarea și filtrarea cărților.
+- Înregistrarea unei cărți noi.
+- Evidența împrumuturilor.
+- Înregistrarea retururilor.
 
-## Funcționalități principale
-- Vizualizarea catalogului de cărți
-- Căutarea și filtrarea după titlu, autor și categorie
-- Adăugarea unei cărți noi
-- Înregistrarea împrumutului și a returului
-- Gestionarea informațiilor despre cititori
+## 3. Arhitectura modulară
+Aplicația este organizată în trei module:
+- **GUI (Interfața grafică):** asigură interacțiunea utilizatorului cu aplicația.
+- **Application Logic (Logica aplicației):** gestionează operațiile și regulile sistemului.
+- **Data Layer (Stratul de date):** asigură stocarea și gestionarea informațiilor.
 
-## Arhitectura modulară
-1. **Interfața grafică (GUI):** afișează ferestrele, formularele, butoanele și tabelele.
-2. **Logica aplicației:** validează datele și gestionează operațiile asupra cărților și împrumuturilor.
-3. **Stratul de date:** păstrează informațiile despre cărți, cititori și tranzacții.
+## 4. Diagrama UML
+Diagrama Use Case prezintă actorii și principalele funcționalități ale sistemului.
 
-## Diagrama UML
-Diagrama cazurilor de utilizare este disponibilă în `diagrams/04_diagrama_UML.svg`.
+Fișier: `diagrams/04_diagrama_UML.svg`
 
-## Prototip
-Fișierele SVG din `prototype/` pot fi importate în Figma și editate. După import, trebuie configurate conexiunile din fila **Prototype** pentru a obține navigarea interactivă.
-- `01_pagina_principala.svg`
-- `02_adaugare_carte.svg`
-- `03_imprumut_retur.svg`
+## 5. Prototipul Figma
+Prototipul conține trei ecrane:
+1. Pagina principală – catalogul de cărți.
+2. Adăugare carte – formularul de înregistrare.
+3. Împrumut și retur – gestionarea circulației cărților.
 
-## Structura proiectului
-```text
-Gestiune-Biblioteca-Desktop/
-├── docs/
-├── diagrams/
-└── prototype/
-```
+Fișierele prototipului se găsesc în folderul `prototype`.
 
-## Tehnologii și instrumente
-- Figma – proiectarea interfeței și prototipare
-- Git – controlul versiunilor
-- GitHub – găzduirea repository-ului și Pull Request
+## 6. Documentație
+Documentația și ghidul de utilizare a prototipului sunt incluse în folderul `docs`.
+
+## 7. Tehnologii și instrumente
+- Figma
+- Git
+- GitHub
+- UML
