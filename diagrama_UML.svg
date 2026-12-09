@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="900" viewBox="0 0 1440 900">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C35"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CFF"/><stop offset="1" stop-color="#5D4AE8"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65E4D2"/><stop offset="1" stop-color="#2DB8B0"/></linearGradient>
+ <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6A46B"/><stop offset="1" stop-color="#6C463D"/></linearGradient>
+ <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#708DBD"/><stop offset="1" stop-color="#243B67"/></linearGradient>
+ <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D97867"/><stop offset="1" stop-color="#512E4D"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect x="0" y="0" width="1440" height="900" rx="0" fill="#F4F5FC" stroke="none" stroke-width="1" opacity="1" />
+<text x="80" y="75" font-family="Inter, Arial, sans-serif" font-size="25" fill="#151B35" font-weight="800" text-anchor="start" >DIAGRAMĂ UML • CAZURI DE UTILIZARE</text>
+<text x="80" y="105" font-family="Inter, Arial, sans-serif" font-size="14" fill="#69718D" font-weight="400" text-anchor="start" >Aplicația desktop „Gestionarea unei biblioteci”</text>
+<rect x="310" y="150" width="920" height="680" rx="22" fill="#FFFFFF" stroke="#B8BDE0" stroke-width="2" opacity="1" />
+<text x="770" y="190" font-family="Inter, Arial, sans-serif" font-size="18" fill="#20264A" font-weight="700" text-anchor="middle" >Sistem: Gestionarea unei biblioteci</text>
+<circle cx="150" cy="390" r="25" fill="none" stroke="#303858" stroke-width="4"/>
+<line x1="150" y1="415" x2="150" y2="510" stroke="#303858" stroke-width="4"/>
+<line x1="105" y1="450" x2="195" y2="450" stroke="#303858" stroke-width="4"/>
+<line x1="150" y1="510" x2="110" y2="570" stroke="#303858" stroke-width="4"/>
+<line x1="150" y1="510" x2="190" y2="570" stroke="#303858" stroke-width="4"/>
+<text x="150" y="610" font-family="Inter, Arial, sans-serif" font-size="16" fill="#20264A" font-weight="700" text-anchor="middle" >Bibliotecar</text>
+<line x1="195" y1="455" x2="470" y2="270" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="270" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="276" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Vizualizează catalogul</text>
+<line x1="195" y1="455" x2="470" y2="350" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="350" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="356" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Caută și filtrează cărți</text>
+<line x1="195" y1="455" x2="470" y2="430" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="430" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="436" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Adaugă carte nouă</text>
+<line x1="195" y1="455" x2="470" y2="510" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="510" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="516" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Modifică datele unei cărți</text>
+<line x1="195" y1="455" x2="470" y2="590" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="590" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="596" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Înregistrează împrumut</text>
+<line x1="195" y1="455" x2="470" y2="670" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="670" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="676" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Înregistrează retur</text>
+<line x1="195" y1="455" x2="470" y2="750" stroke="#8B91AE" stroke-width="1.6"/>
+<ellipse cx="760" cy="750" rx="285" ry="31" fill="#F0EEFF" stroke="#7669D8" stroke-width="1.8"/>
+<text x="760" y="756" font-family="Inter, Arial, sans-serif" font-size="15" fill="#292E54" font-weight="650" text-anchor="middle" >Gestionează cititori</text>
+</svg>

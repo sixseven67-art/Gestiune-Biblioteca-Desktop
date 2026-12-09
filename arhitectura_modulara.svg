@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1440" height="820" viewBox="0 0 1440 820">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1020"/><stop offset="1" stop-color="#151C35"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B7CFF"/><stop offset="1" stop-color="#5D4AE8"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#65E4D2"/><stop offset="1" stop-color="#2DB8B0"/></linearGradient>
+ <linearGradient id="cover1" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D6A46B"/><stop offset="1" stop-color="#6C463D"/></linearGradient>
+ <linearGradient id="cover2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#708DBD"/><stop offset="1" stop-color="#243B67"/></linearGradient>
+ <linearGradient id="cover3" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D97867"/><stop offset="1" stop-color="#512E4D"/></linearGradient>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="16"/></filter>
+</defs>
+<rect x="0" y="0" width="1440" height="820" rx="0" fill="#F4F5FC" stroke="none" stroke-width="1" opacity="1" />
+<text x="80" y="75" font-family="Inter, Arial, sans-serif" font-size="26" fill="#151B35" font-weight="800" text-anchor="start" >ARHITECTURA MODULARĂ</text>
+<text x="80" y="105" font-family="Inter, Arial, sans-serif" font-size="14" fill="#69718D" font-weight="400" text-anchor="start" >Separarea interfeței, logicii aplicației și a stratului de date</text>
+<rect x="300" y="170" width="840" height="135" rx="22" fill="#EAE7FF" stroke="#7669D8" stroke-width="2" opacity="1" />
+<circle cx="375" cy="237" r="34" fill="#7669D8" stroke="none" stroke-width="1"/>
+<text x="375" y="244" font-family="Inter, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="800" text-anchor="middle" >UI</text>
+<text x="440" y="225" font-family="Inter, Arial, sans-serif" font-size="20" fill="#20264A" font-weight="750" text-anchor="start" >INTERFAȚA GRAFICĂ (GUI)</text>
+<text x="440" y="258" font-family="Inter, Arial, sans-serif" font-size="14" fill="#59627F" font-weight="400" text-anchor="start" >Ferestre • Butoane • Formulare • Tabele</text>
+<rect x="300" y="390" width="840" height="135" rx="22" fill="#E2F0FF" stroke="#4E8BCB" stroke-width="2" opacity="1" />
+<circle cx="375" cy="457" r="34" fill="#4E8BCB" stroke="none" stroke-width="1"/>
+<text x="375" y="464" font-family="Inter, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="800" text-anchor="middle" >BL</text>
+<text x="440" y="445" font-family="Inter, Arial, sans-serif" font-size="20" fill="#20264A" font-weight="750" text-anchor="start" >LOGICA APLICAȚIEI</text>
+<text x="440" y="478" font-family="Inter, Arial, sans-serif" font-size="14" fill="#59627F" font-weight="400" text-anchor="start" >Gestionarea cărților • Împrumuturi • Validări</text>
+<rect x="300" y="610" width="840" height="135" rx="22" fill="#E1F5EF" stroke="#43A58B" stroke-width="2" opacity="1" />
+<circle cx="375" cy="677" r="34" fill="#43A58B" stroke="none" stroke-width="1"/>
+<text x="375" y="684" font-family="Inter, Arial, sans-serif" font-size="16" fill="#FFFFFF" font-weight="800" text-anchor="middle" >DB</text>
+<text x="440" y="665" font-family="Inter, Arial, sans-serif" font-size="20" fill="#20264A" font-weight="750" text-anchor="start" >STRATUL DE DATE</text>
+<text x="440" y="698" font-family="Inter, Arial, sans-serif" font-size="14" fill="#59627F" font-weight="400" text-anchor="start" >Cărți • Cititori • Împrumuturi • Istoric</text>
+<line x1="720" y1="320" x2="720" y2="375" stroke="#747B9C" stroke-width="3"/>
+<path d="M710 365 L720 378 L730 365" fill="none" stroke="#747B9C" stroke-width="3"/>
+<line x1="720" y1="540" x2="720" y2="595" stroke="#747B9C" stroke-width="3"/>
+<path d="M710 585 L720 598 L730 585" fill="none" stroke="#747B9C" stroke-width="3"/>
+<text x="1180" y="250" font-family="Inter, Arial, sans-serif" font-size="12" fill="#69718D" font-weight="600" text-anchor="start" >Date introduse</text>
+<text x="1180" y="470" font-family="Inter, Arial, sans-serif" font-size="12" fill="#69718D" font-weight="600" text-anchor="start" >Reguli și operații</text>
+<text x="1180" y="690" font-family="Inter, Arial, sans-serif" font-size="12" fill="#69718D" font-weight="600" text-anchor="start" >Stocare</text>
+</svg>
